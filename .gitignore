@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+checkpoints/
+results/
+logs/
+.DS_Store
+*.pdf
